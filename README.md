@@ -6,23 +6,6 @@
 
 **mayy** · Frontend or full-stack engineer
 
-## Currently learning
-
-> nothing
-
-**Learning next**
-
-- Jupyter Notebook
-- HTML
-- CSS
-
-👥 **1** followers · **1** following
-
-## Tools I’m practicing
-
-- **Jupyter Notebook** · 83%
-- **HTML** · 9%
-- **CSS** · 7%
 
 ## Projects in progress
 
@@ -30,7 +13,7 @@
 <summary><b>miniweb</b> · HTML</summary>
 
 A selected project from this GitHub profile.<br/>
-⭐ 2 · 🍴 0
+⭐ 3 · 🍴 0
 
 [View repository](https://github.com/mayxosaragi/miniweb)
 </details>
@@ -39,7 +22,7 @@ A selected project from this GitHub profile.<br/>
 <summary><b>belajar-ML</b> · Jupyter Notebook</summary>
 
 A selected project from this GitHub profile.<br/>
-⭐ 1 · 🍴 0
+⭐ 2 · 🍴 0
 
 [View repository](https://github.com/mayxosaragi/belajar-ML)
 </details>
